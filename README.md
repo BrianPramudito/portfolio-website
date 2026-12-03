@@ -37,7 +37,7 @@ I have a basic understanding of HTML, CSS, and Java, and I am currently developi
 
 ## Repository
 
-GitHub: https://github.com/Bryan136-j/portfolio-website
+GitHub: https://github.com/BrianPramudito/portfolio-website
 
 ## Run Locally
 
